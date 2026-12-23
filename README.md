@@ -1,4 +1,3 @@
-# Effects-of-The-Minimum-Wage-
 # House Prices and Employment in Finance and Insurance
 
 **How closely does employment in finance and insurance track house prices?**
